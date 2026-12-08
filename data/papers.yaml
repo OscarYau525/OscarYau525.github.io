@@ -46,7 +46,7 @@ papers:
   - title: "EMA-Nesterov: Stabilizing Nesterov's Lookahead for Accelerated Deep Learning Optimization"
     year: 2026
     authors: Chung-Yiu Yau, Dawei Li, Athanasios Glentis, Valentyn Boreiko, Hoi-To Wai, Mingyi Hong
-    url: https://arxiv.org/pdf/2605.25395
+    url: https://openreview.net/pdf?id=MTYA6Kc3Bb
     groups: [llm]
     highlight: true
     tldr: >-
@@ -76,15 +76,15 @@ papers:
   - title: "Revisiting the Adam-SGD Gap in LLM Pre-Training: The Role of Large Effective Learning Rates"
     year: 2026
     authors: Athanasios Glentis, Dawei Li, Chung-Yiu Yau, Mingyi Hong
-    url: https://arxiv.org/pdf/2605.17787
+    url: https://openreview.net/pdf/9c95ac620f611cfe01086df768b9f1c54b743bfd.pdf
     groups: [llm]
     tldr: >-
       tldr: This paper revisits why SGD underperforms Adam in LLM pre-training and identifies the main issue as SGD's difficulty in sustaining the large effective learning rates that Adam naturally achieves. It shows that large weight-to-gradient ratios and occasional severe output-layer gradient spikes constrain SGD, while simple clipping mechanisms stabilize large-learning-rate SGD enough to close most of the performance gap to Adam.
 
-  - title: "A Stochastic Approximation Approach for Efficient Decentralized Optimization on Random Networks"
+  - title: "Stochastic Approximation Approach for Decentralized Optimization on Time Varying Random Networks"
     year: 2026
     authors: Chung-Yiu Yau, Haoming Liu, Hoi-To Wai
-    url: https://arxiv.org/pdf/2410.18774v2
+    url: https://openreview.net/pdf?id=CZkji2IRik
     groups: [decen-opt]
     tldr: >-
       tldr: We propose the first asynchronous decentralized optimization algorithm that utilizes the primal-dual framework on random graph and randomly sparsified communications. Our algorithms operate in practical scenario such as decentralized systems with unstable pairwise communication and asynchronous gradient computation.
@@ -101,7 +101,7 @@ papers:
   - title: "RoSTE: An Efficient Quantization-Aware Supervised Fine-Tuning Approach for Large Language Models"
     year: 2025
     authors: Quan Wei, Chung-Yiu Yau, Hoi-To Wai, Yang (Katie) Zhao, Dongyeop Kang, Youngsuk Park, Mingyi Hong
-    url: https://arxiv.org/pdf/2502.09003
+    url: https://openreview.net/pdf?id=h30EzoI3s0
     groups: [model-comp]
     tldr: >-
       tldr: This paper re-emphasizes the role of incoherence processing in Quantization-Aware Training by identifying rotated quantization as a bias-reduction for straight-through estimated gradient training. Our algorithm achieves state-of-the-art 4-bits weight-activation quantized fine-tuned LLMs from full-precision pre-trained models such as Llama and Pythia.
@@ -171,7 +171,7 @@ papers:
   - title: "DoCoM: Compressed Decentralized Optimization with Near-Optimal Sample Complexity"
     year: 2023
     authors: Chung-Yiu Yau, Hoi-To Wai
-    url: https://arxiv.org/pdf/2202.00255
+    url: https://openreview.net/pdf?id=W0ehjkl9x7
     groups: [decen-opt]
     tldr: >-
       tldr: DoCoM is a decentralized optmization algorithm based on gradient tracking while supports communication compression such as sparsification and quantization. DoCoM incorporates a variance-reduced gradient tracker and speeds-up the non-convex stochastic optimization convergence to the rate of \(\mathcal{O}(T^{-2/3})\).
