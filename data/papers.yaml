@@ -54,6 +54,8 @@ papers:
     links:
       - type: code
         url: https://github.com/OptimAI-Lab/ema-nesterov
+      - type: poster
+        url: uploads/ema_nesterov_poster.pdf
     figures:
       - src: uploads/river_valley_edit_flat.png
         width: 9
@@ -91,6 +93,8 @@ papers:
     links:
       - type: code
         url: https://github.com/OscarYau525/FSPDA
+      - type: poster
+        url: uploads/fspda_poster.pdf
       - type: slides
         url: uploads/FSPDA_slides_asilomar.pdf
     figures:
